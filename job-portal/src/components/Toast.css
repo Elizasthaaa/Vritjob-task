@@ -1,0 +1,65 @@
+/* Position */
+.toast-wrapper {
+  position: fixed;
+  top: 16px;
+  right: 16px;
+  z-index: 100;
+  width: 320px;
+}
+
+/* Toast */
+.toast {
+  background: #ffffff;
+  border-radius: 16px;
+  border: 1px solid #d1fae5; /* emerald-100 */
+  box-shadow: 0 20px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Content */
+.toast-content {
+  display: flex;
+  gap: 12px;
+  padding: 16px;
+}
+
+/* Indicator dot */
+.toast-indicator {
+  margin-top: 4px;
+  height: 12px;
+  width: 12px;
+  border-radius: 999px;
+  background: #10b981; 
+}
+
+/* Text */
+.toast-text {
+  flex: 1;
+}
+
+.toast-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #0f172a;
+  margin: 0;
+}
+
+.toast-message {
+  margin-top: 2px;
+  font-size: 14px;
+  color: #475569;
+}
+
+/* Close button */
+.toast-close {
+  border: none;
+  background: transparent;
+  color: #94a3b8;
+  cursor: pointer;
+  font-size: 14px;
+  line-height: 1;
+  transition: color 0.2s ease;
+}
+
+.toast-close:hover {
+  color: #475569;
+}

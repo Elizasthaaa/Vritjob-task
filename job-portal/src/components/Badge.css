@@ -1,0 +1,25 @@
+.badge {
+  padding: 4px 12px;
+  font-size: 12px;
+  border-radius: 999px;
+  border: 1px solid;
+  font-weight: 500;
+}
+
+.badge--internship {
+  background: #f5f3ff;
+  color: #6d28d9;
+  border-color: #ede9fe;
+}
+
+.badge--remote {
+  background: #eff6ff;
+  color: #1d4ed8;
+  border-color: #dbeafe;
+}
+
+.badge--fulltime {
+  background: #ecfdf5;
+  color: #047857;
+  border-color: #d1fae5;
+}
